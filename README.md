@@ -2,7 +2,9 @@
 
 This repository is the supplementary material for the integrative review:
 
-> **Artificial Intelligence–Driven Biomarker Discovery in Genitourinary Oncology: An Integrative Review**
+> Chaux A, Britos P. **Artificial Intelligence–Driven Biomarker Discovery in Genitourinary Oncology: An Integrative Review.** *Medical Research Archives*. 2026;14(11). doi:[10.18103/mra.2026.0777](https://doi.org/10.18103/mra.2026.0777)
+
+Published open access on 2026-11-30: https://esmed.org/MRA/mra/article/view/8055
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22928227.svg)](https://doi.org/10.5281/zenodo.22928227)
 
@@ -21,7 +23,7 @@ No full-text PDFs are hosted in this repository. Every included and excluded stu
 | `extraction/` | Full data-extraction dataset (n=507) and its codebook. |
 | `risk_of_bias/` | Full critical-appraisal dataset (MMAT 2018 + PROBAST + TRIPOD+AI, n=507) and its codebook. |
 | `logs/` | Decision log and workflow log documenting methodological decisions made during screening, appraisal, and extraction (both authors acted as the two independent reviewers referenced throughout). |
-| `manuscript/` | `AIBIO_GU_MANUSCRIPT_MRA_accepted.md`: the version accepted in *Medical Research Archives* (blinded format, AMA superscript citations; Figure 1 as `PRISMA_2020_AIBIO_GU_r1.png`). `AIBIO_GU_MANUSCRIPT.md` and `PRISMA_2020_AIBIO_GU.png`: the earlier pre-submission version, kept for provenance. Also the RIS file for the 69 references cited in the text. |
+| `manuscript/` | `AIBIO_GU_MANUSCRIPT_MRA_accepted.md`: the version accepted in *Medical Research Archives* (blinded format, AMA superscript citations; Figure 1 as `PRISMA_2020_AIBIO_GU_r1.png`); the version of record is the published article. `AIBIO_GU_MANUSCRIPT.md` and `PRISMA_2020_AIBIO_GU.png`: the earlier pre-submission version, kept for provenance. Also the RIS file for the 69 references cited in the text. |
 | `AIBIO_GU_synthesis_summary.md` | Narrative synthesis and mapping tables (tumor site × data modality × clinical purpose) underlying the manuscript's Results section. |
 
 ## Review design
@@ -34,11 +36,11 @@ No full-text PDFs are hosted in this repository. Every included and excluded stu
 
 ## Status
 
-The manuscript was accepted for publication in *Medical Research Archives* (European Society of Medicine) on 2026-11-02 and is in copyediting (submission MRA-2026-0777). The repository was synchronized with the accepted version on 2026-11-03; it will be updated again once the published version and its DOI are available.
+Published in *Medical Research Archives* (European Society of Medicine), Volume 14, Issue 11, on 2026-11-30 (DOI [10.18103/mra.2026.0777](https://doi.org/10.18103/mra.2026.0777); submission MRA-2026-0777, accepted 2026-11-02). The article's Data Availability statement points to this repository and to its Zenodo concept DOI. The manuscript files in `manuscript/` are the accepted version; the version of record is the one published by the journal.
 
 ## Citing this repository
 
-If you reuse this material, please cite the manuscript above and, for the dataset itself, this repository's Zenodo record: https://doi.org/10.5281/zenodo.22928227 (concept DOI, always resolving to the latest archived version).
+If you reuse this material, please cite the published article (Chaux A, Britos P. *Med Res Arch*. 2026;14(11). doi:10.18103/mra.2026.0777) and, for the dataset itself, this repository's Zenodo record: https://doi.org/10.5281/zenodo.22928227 (concept DOI, always resolving to the latest archived version).
 
 ## License
 
